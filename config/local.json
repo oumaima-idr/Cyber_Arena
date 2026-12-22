@@ -1,0 +1,14 @@
+{
+  "ports": {
+    "red-kali": 9443,
+    "red-ubuntu": 9444,
+    "blue-web": 9445,
+    "blue-honey": 9446,
+    "blue-app": 9447
+  },
+  "udp": 9001,
+  "intervalle": 2,
+  "seuil": 6,
+  "workers": 5,
+  "simultanes": 2
+}

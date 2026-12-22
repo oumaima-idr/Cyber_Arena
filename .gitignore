@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.crt
+*.key
+*.csr
+*.pem
+*.pfx
+*.p12
+*.srl
+*.log
+*.zip
+*Zone.Identifier*
+results/
+logs/
+pki/
